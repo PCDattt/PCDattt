@@ -1,1 +1,1 @@
-![PCDattt's GitHub stats](https://github-stats-extended.vercel.app/api?username=PCDattt&show=contributions,all_time_contribs,prs_merged,issues_authored&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show_icons=true&hide_title=true&hide=prs,contribs,stars)
+![PCDattt's GitHub stats](https://github-stats-extended.vercel.app/api?username=PCDattt&show=contributions,all_time_contribs,prs_merged,issues_authored&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show_icons=true&hide_title=true&hide=prs,contribs,stars&hide_rank=true)
